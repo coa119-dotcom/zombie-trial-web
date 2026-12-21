@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>시험판 주석</title>
+<style>
+body { display:grid; grid-template-rows:58px minmax(0,1fr); margin:0; background:#080b0c; color:#dfd9c7; font:15px system-ui }
+nav { display:flex; gap:12px; padding:0 12px; overflow-x:auto }
+a { color:#e2c492; text-decoration:none }
+nav.edit a { display:none }
+button { background:#292b29; border:1px solid #665940; color:inherit; font:inherit; min-height:42px; cursor:pointer }
+section { min-width:0; min-height:0 }
+iframe { display:block; width:100%; height:100%; border:0 }
+</style>
+</head>
+<body>
+<nav><a href="./index.html">‹ 역 선택</a></nav>
+<section><iframe title="시험판"></iframe></section>
+<script>
+const params = new URLSearchParams(location.search)
+params.set('preview','1')
+if (!params.get('start')) params.set('start','잠실나루')
+document.querySelector('iframe').src='./game/index.html?'+params
+</script>
+<script src="notes.js"></script>
+</body></html>

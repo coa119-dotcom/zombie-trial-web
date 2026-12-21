@@ -1,0 +1,89 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0c1111"><link rel="icon" href="data:,"><title>서울 지하철 생존기</title><style>
+*{box-sizing:border-box}html{background:#0b1010;color:#eee5d6;color-scheme:dark}main{font:15px/1.55 "Malgun Gothic",sans-serif;margin:auto;max-width:1460px;padding:0 16px 36px;height:100%;overflow:auto;overscroll-behavior:none}header,form,.row{display:flex;align-items:center;gap:10px}header{padding:18px 0 12px;justify-content:space-between}h1{font-size:22px;margin:0;letter-spacing:-1px}small{color:#c0b59f}button,input,select{font:inherit;min-height:44px;border:1px solid #3f463f;background:#171e1c;color:#eee5d6;border-radius:4px;cursor:pointer;padding:8px 14px}form{margin-bottom:14px}input{flex:1;min-width:0;font-size:16px}form button{background:#eac782;color:#211b10;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,286px),1fr));gap:15px}article{background:#101615;border:1px solid #2a332f;overflow:hidden;border-radius:4px}a{display:block;text-decoration:none;color:inherit}figure{margin:0;aspect-ratio:16/9;background:#1c2422;position:relative}img{display:block;width:100%;height:100%;object-fit:cover}figcaption{padding:10px 12px 13px;display:flex;justify-content:space-between;align-items:center}figcaption strong{font-size:18px}figcaption small{margin-left:7px}a:hover,a:focus-visible{background:#21312c;color:#f0cb86}a em{font-style:normal;color:#efca88;font-size:14px}p{word-break:keep-all;margin:0 0 14px;color:#b5bcb2;font-size:14px}b{color:#e4be7a}.row{overflow:auto;margin:0 0 14px;padding-bottom:2px;scrollbar-width:thin}.row button{white-space:nowrap;flex-shrink:0}.row button[aria-pressed=true]{color:#ffdb9c;border-color:#987749;background:#30281a}#message{color:#f5ae72}#message:empty{display:none}@container (min-width:820px){header{padding-top:22px}h1{font-size:26px}.control{display:flex;align-items:center;gap:16px}form{width:310px}input{width:200px}}@container (max-width:620px){.row{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.row button{padding:6px 2px;font-size:14px}.row button:first-child{grid-row:span 2;height:100%}}@container (max-width:390px){h1{font-size:19px}header small{font-size:11px}}
+
+.vendors{margin:4px 0 22px}.vendors h2{font-size:18px;margin:0 0 6px;color:#edcb90}.vendors nav{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.vendors a{display:flex;flex-direction:column;background:#151b19;border:1px solid #3c4239;overflow:hidden;border-radius:4px}.vendors img{aspect-ratio:1.8;object-position:center 28%;height:auto}.vendors span{padding:8px 10px;display:flex;gap:3px 9px;align-items:baseline;flex-wrap:wrap}.vendors small{word-break:keep-all;font-size:14px;color:#b9b7a9}.vendors a:is(:hover,:focus-visible){border-color:#edcb90}.vendors p{margin-bottom:10px}
+@container (min-width:671px) and (max-width:910px){.vendors nav{grid-template-columns:repeat(4,1fr)}}
+@container (max-width:670px){.vendors nav{grid-template-columns:repeat(2,1fr);gap:7px}.vendors img{width:100%;aspect-ratio:1.8;height:auto}.vendors span{flex-direction:column;padding:5px 6px}.vendors small{word-break:keep-all}}
+.merchant-option{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px;margin-bottom:8px;color:#e6d2a8}
+.merchant-option input{flex:none;width:20px;height:20px;margin:0;accent-color:#e0b776}
+
+.job-picker{display:flex;gap:12px;align-items:center;margin:6px 0 20px;color:#d7c4a1}
+.job-picker select{font:inherit;color:#ffe0aa;border:1px solid #695841;background:#1a1d1d;min-height:44px;padding:0 14px}
+</style></head><body><script src="notes.js"></script><main><header><h1>서울 지하철 생존기</h1><small>시연판 · 656개 역</small><a style="color:#edc583" href="./review.html">주석 모드</a></header>
+<label class="job-picker">시작 직업 <select id="job"><option value="scholar">의사</option><option value="laborer">깡패</option><option value="athlete">운동선수</option><option value="politician">요원</option></select></label>
+<section class="vendors"><h2>잠실나루역</h2><nav aria-label="잠실나루역 시연">
+<a href="./game/index.html?preview=1&amp;start=%EC%9E%A0%EC%8B%A4%EB%82%98%EB%A3%A8"><img src="thumbs/jamsillaru.webp" alt=""><span><strong>잠실나루</strong><small>아침부터 밤까지</small></span></a>
+</nav><p>개찰구 앞과 창가의 두 생존자를 눌러 말을 걸어 보세요. 게임 시간이 지나면 창밖 풍경도 바뀝니다.</p></section>
+<section class="vendors"><h2>가판 거래 테스트</h2><p>같은 역에서 한 명일 때와 두 명일 때를 비교해 보세요. 천막을 누르면 그 사람과 거래합니다.</p><nav aria-label="가판 거래 테스트">
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;seed=1&amp;start=%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%EC%B2%AD"><img src="thumbs/ydpoffice.webp" alt=""><span><strong>영등포구청</strong><small>보따리상인 한 명</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;seed=42&amp;start=%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%EC%B2%AD"><img src="thumbs/ydpoffice.webp" alt=""><span><strong>영등포구청</strong><small>보따리상인 · 용접공</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;seed=1&amp;start=%EB%8C%80%EB%B0%A9"><img src="thumbs/daebang.webp" alt=""><span><strong>대방</strong><small>보따리상인 한 명</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;seed=42&amp;start=%EB%8C%80%EB%B0%A9"><img src="thumbs/daebang.webp" alt=""><span><strong>대방</strong><small>보따리상인 · 용접공</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;seed=42&amp;start=%EA%B0%95%EB%82%A8"><img src="thumbs/gangnam.webp" alt=""><span><strong>강남</strong><small>용접공 · 보따리상인</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;start=%EB%AC%B8%EB%9E%98"><img src="thumbs/vendor-table.webp" alt=""><span><strong>문래</strong><small>접이식 탁자</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;start=%EC%B2%AD%EC%82%B0"><img src="thumbs/pyeongtaekjije.webp" alt=""><span><strong>청산</strong><small>보따리상인</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;start=%EC%A2%85%EB%A1%9C3%EA%B0%80"><img src="thumbs/jongno3.webp" alt=""><span><strong>종로3가</strong><small>용접공 · 보따리상인</small></span></a>
+<a href="./game/index.html?preview=1&amp;merchant=1&amp;market=1&amp;start=%EC%84%9C%EC%9A%B8%EC%97%AD"><img src="thumbs/seoulcentral.webp" alt=""><span><strong>서울역</strong><small>보따리상인 · 용접공</small></span></a>
+</nav></section>
+<label class="merchant-option"><input type="checkbox" id="merchant">역 이름 검색 시 같은 판으로 다시 시작</label>
+<h2 id="halls">대합실 둘러보기</h2>
+<div class="control"><form id="form"><input id="name" aria-label="역 이름" placeholder="역 이름 검색" list="names" autocomplete="off"><datalist id="names"></datalist><button>시작</button></form><div class="row" id="types"></div></div>
+<p>그림을 누르면 해당 역에서 시작합니다. 아래에 없는 역도 이름으로 검색할 수 있습니다. 역마다 배경은 고정되고 상인은 달라질 수 있습니다.<br> 첫 상인은 보따리상인입니다. 일반역의 기본 확률은 보따리상인 60%, 용접공 40%입니다. 출발 후 새 역에서 못 만난 쪽의 확률은 10%포인트씩 오릅니다. 2개 노선 역에는 보따리상인이, 3개 이상에는 둘 다 항상 있습니다. 두 사람이 함께 나오면 기본 확률로 돌아갑니다.<br>가로 화면에서 빈 바닥을 누르면 장소가 보입니다.</p><p id="message"></p><div class="grid" id="grid"></div>
+</main><script src="halls.js"></script><script src="stations.js"></script><script>
+const review=document.querySelector('header a');
+const byId=id=>document.getElementById(id),all=entries.flatMap(e=>e.stations).sort((a,b)=>a.localeCompare(b,'ko')),url=k=>'./game/index.html?preview=1&job='+byId('job').value+'&start='+encodeURIComponent(k)+(byId('merchant').checked?'&merchant=1&seed=42':'')
+review.onclick=()=>{let name=byId('name').value.trim();if(!all.includes(name))name=name.replace(/역$/,'');review.href='./review.html?'+url(all.includes(name)?name:'잠실나루').split('?')[1]}
+const job=byId('job')
+job.value=sessionStorage.getItem('previewJob')||'scholar'
+function updateJob(){
+  sessionStorage.setItem('previewJob',job.value)
+  for(const card of document.querySelectorAll('.vendors a[href*="game/index.html"]')){
+    const link=new URL(card.href)
+    link.searchParams.set('job',job.value)
+    card.href=link.href
+  }
+  draw()
+}
+job.onchange=updateJob
+byId('merchant').onchange=draw
+const labels={us:'지상 일반',ds:'지하 일반',ut:'지상 환승',dt:'지하 환승'}
+const groups=['전체',...Object.values(labels),'연기']
+let tab=sessionStorage.getItem('stationGroup')
+if(!groups.includes(tab))tab='전체'
+const gallery=[
+  ...photoRooms,
+  {station:'문래',group:'ds',src:'thumbs/문래.webp',shape:'대합실'},
+  {station:'잠실나루',group:'us',src:'thumbs/jamsillaru.webp',shape:'고가역',air:'smoke'},
+]
+
+byId('names').innerHTML=all.map(n=>'<option value="'+n+'">').join('')
+byId('form').onsubmit=e=>{e.preventDefault();let n=byId('name').value.trim();if(!all.includes(n)&&n.endsWith('역'))n=n.slice(0,-1);if(all.includes(n))location.href=url(n);else byId('message').textContent='목록에서 역 이름을 골라 주세요.'}
+const preview=new IntersectionObserver(entries=>{
+  for(const {isIntersecting,target} of entries){
+    if(!isIntersecting)continue
+    preview.unobserve(target)
+    if(!target.isConnected||target.querySelector('canvas'))continue
+    const room=gallery[target.dataset.room]
+    const layer=document.createElement('div')
+    layer.style.cssText='position:absolute;inset:0;overflow:hidden;pointer-events:none'
+    if(room.station==='문래')layer.style.top='8.5%'
+    gatePreview.mountGateDefense(layer,room.id??room.station,1)
+    if(layer.childElementCount)target.append(layer)
+  }
+})
+function draw(){
+preview.disconnect()
+sessionStorage.setItem('stationGroup',tab)
+document.querySelectorAll('.row button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===tab))
+byId('grid').innerHTML=gallery.map((r,i)=>{
+  const group=labels[r.group]
+  const air=r.air==='smoke'?'연기':''
+  if(tab!=='전체'&&tab!==group&&tab!==air)return ''
+  const href='./game/index.html?preview=1&job='+job.value+'&start='+encodeURIComponent(r.station)+'&merchant=1&seed='+(r.seed??42)
+  const src=r.src
+  return '<article><a href="'+href+'"><figure data-room="'+i+'"><img loading="lazy" src="'+src+'" alt="'+r.station+' 대합실"></figure><figcaption><div><strong>'+r.station+' · '+r.shape+'</strong><small>'+group+(air?' · '+air:'')+'</small></div><em>시작 ›</em></figcaption></a></article>'
+}).join('')
+for(const figure of byId('grid').querySelectorAll('figure'))preview.observe(figure)
+}
+for(const group of groups){const b=document.createElement('button');b.textContent=group;b.onclick=()=>{tab=group;draw()};byId('types').append(b)}updateJob()
+</script></body></html>
